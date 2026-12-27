@@ -12735,3 +12735,9 @@ hamilton-2026-book-ramsey-9-15:
   date: "2026-12-27"
   doi: "https://doi.org/10.5281/zenodo.25687384"
   added_by: hamiltoneyeinc
+
+hamilton-2026-book-ramsey-9-16:
+  string: "C. Hamilton, Exact Book Ramsey Number R(B_9, B_16) = 51 via Projected Eigenlattice Determinants, Six-Vertex Flags, and Lean 4 Verification, Zenodo."
+  date: "2026-12-27"
+  doi: "https://doi.org/10.5281/zenodo.25694288"
+  added_by: hamiltoneyeinc
