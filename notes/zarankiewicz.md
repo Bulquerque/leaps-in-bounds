@@ -64,3 +64,11 @@ A separate equality test at order 30 used the forced split into degree-eleven an
 At total weight 311, a degree-twelve row whose projection weighs 119 leaves 180 ones in sixteen outside columns. Gains above eleven must sum to at least four. Gains above ten must sum to at least twenty. The first test makes the candidate set small, while the second can settle cases that pass the first test.
 
 For a fixed projection, sort the outside supports by size and use the gains as weights. A set of mutually conflicting supports contributes at most its largest weight. A pair of chosen supports also excludes every further support that would share three positions with both. Retaining these triple conflicts tightens the bound obtained from pairwise conflicts alone. The kernel checks can be split by projection, keeping the tables of possible supports separate from the bounds on compatible subsets.
+
+### Transferring the projection deficit at order 29
+
+At weight 329, for a line of degree k let W be the sum of the degrees of its neighbours minus k. The sum of k(k-1) - 15k + 170 - W over all 58 lines is -10. A contradiction follows if transfers across incidences can cover all local deficits.
+
+A degree-ten line with W at least 111 has 28 projected blocks of size four, except possibly a single triple. Some marked point has load twelve, giving an adjacent degree-thirteen line. The nine blocks through the original line in this second projection, with the original line removed, form a linear family on twelve points. Completing a possible triple to a four-set gives a configuration of nine four-sets that meet pairwise in one point. This structure gives the bounds needed to pay the degree-ten deficits within the degree-thirteen surplus.
+
+For degree eleven at projected weight 116, the eighteen outside columns would need 202 ones in total. The 3,370 representatives at minimum point load seven are handled in two parts. A single case containing a six-block is checked separately from the 3,369 ordinary cases. Keeping this exception separate simplifies the coverage proof for the ordinary list.
