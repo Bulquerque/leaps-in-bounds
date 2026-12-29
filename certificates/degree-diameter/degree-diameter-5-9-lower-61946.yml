@@ -1,0 +1,18 @@
+constant: degree-diameter-5-9
+bound: lower
+value: 61946
+kind: witness
+witness:
+  format: sparse6
+  file: degree-diameter-5-9-lower-61946.s6
+submitted_by: Bulquerque
+date: 2026-12-29
+source: yugeswardeenoo-2026-12-14
+notes: >-
+  Dharunish Yugeswardeenoo's published adjacency list deg5_diam9_n61946.txt
+  (https://doi.org/10.5281/zenodo.25199341, CC BY 4.0,
+  https://creativecommons.org/licenses/by/4.0/) was re-encoded as sparse6
+  without changing the vertex numbers or edges. The original file has MD5
+  6df28034f09300a714d1a97fd92552bc. This is a certificate for the
+  existing construction, not a new bound. AI assisted in the conversion
+  and verification.
