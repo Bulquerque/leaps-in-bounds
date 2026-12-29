@@ -1,0 +1,20 @@
+constant: three-color-ramsey-3-6-8
+bound: lower
+value: 457
+kind: witness
+witness:
+  format: edge-coloring
+  file: three-color-ramsey-3-6-8-lower-457.txt.xz
+submitted_by: Bulquerque
+date: '2026-12-29'
+source: courties-2026-atlas-v13
+notes: >-
+  Explicit evidence for the known Atlas bound, not a new lower bound. OpenAI agents
+  reconstructed a four-copy coloring from the Exoo–Tatarevic graph in
+  certificates/ramsey/ramsey-6-7-lower-115.g6 (edges color 1, nonedges color 2).
+  Pair the four copies into two sides. Within a copy keep the base coloring.
+  Between opposite sides keep it on distinct base vertices and use color 0 on the
+  diagonal. Between the two copies on one side use color 0 off the diagonal
+  and color 2 on it. This is the construction in Xu, Xie, Exoo and Radziszowski
+  (2004), Theorem 7, p. 11 (DOI 10.37236/1788). PR #862 recorded the earlier
+  literature bound; this file supplies its witness.
